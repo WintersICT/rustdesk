@@ -16,3 +16,8 @@ rustflags = [
 #]
 [net]
 git-fetch-with-cli = true
+
+# WintersICT self-hosted RustDesk defaults
+[env]
+RENDEZVOUS_SERVER = "rustdesk.wintersict.nl"
+RS_PUB_KEY = "3blLF8ijN18srmNbk9XqX9anVx6AI+OYxvoXPTHtmlo="
